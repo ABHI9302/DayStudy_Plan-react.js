@@ -1,0 +1,7 @@
+HOW TO RUN (Windows)
+1. Extract the zip.
+2. Open PowerShell in the DevJourney folder.
+3. Run:   npm run dev
+4. Open the link it shows (http://localhost:5173/)
+
+If "vite is not recognized": run   npm install   once, then   npm run dev
